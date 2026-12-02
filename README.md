@@ -15,8 +15,11 @@ To create a 3D model from given orthographic projection.
  <img width="810" height="670" alt="Screenshot 2026-12-02 120238" src="https://github.com/user-attachments/assets/e55987e2-047d-45a5-8a5f-b18f337bd9d8" />
 
 3. click on finish sketch and extrude the diagram to a height of 32mm.
+
  <img width="665" height="586" alt="Screenshot 2026-12-02 120248" src="https://github.com/user-attachments/assets/27ffb734-dafc-48b0-a6b5-726e8937d9c2" />
+
 4. Select the fillet option, select the four required edges and apply a fillet radius of 16mm to create the rounded front portion
+
  <img width="705" height="622" alt="Screenshot 2026-12-02 120258" src="https://github.com/user-attachments/assets/04c5811c-4ea9-489f-b5a7-35e9e8cc4f5c" />
  
 5. Select the centre of the rounded portion and create a hole with a diameter of 16mm.
